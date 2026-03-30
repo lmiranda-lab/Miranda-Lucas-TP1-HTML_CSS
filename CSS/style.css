@@ -1,0 +1,90 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+
+.contenedor {
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+
+.card {
+    background-color: white;
+    border-radius: 5px; 
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+}
+
+.card-header {
+    padding: 20px;
+    color: white;
+    position: relative;
+}
+
+.card-header img {
+    width: 30px;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+}
+
+.card-header h2 {
+    margin-top: 40px;
+}
+
+.alemania {
+    background-color: black;
+}
+
+.arabia {
+    background-color: greenyellow;
+}
+
+.argelia {
+    background-color: darkgreen;
+}
+
+.argentina {
+    background-color: lightblue;
+}
+
+.australia {
+    background-color: yellow;
+}
+
+.austria {
+    background-color: red;
+}
+
+.brasil {
+    background-color: #f5c400;
+    color: black;
+}
+
+.belgica {
+    background-color: darkred;
+}
+
+.card-body {
+    padding: 15px;
+    color: #555;
+    font-size: 14px;
+}
+
+.card-body p {
+    margin: 5px 0;
+}
